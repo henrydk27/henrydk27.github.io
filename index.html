@@ -351,7 +351,6 @@
           <div class="monitor-item"><span class="dot"></span>Redes TCP/IP, LAN, Switches, Access Points</div>
           <div class="monitor-item"><span class="dot"></span>Firewall</div>
           <div class="monitor-item"><span class="dot"></span>Zabbix / Grafana</div>
-          <div class="monitor-item"><span class="dot"></span>Bitdefender</div>
           <div class="monitor-item"><span class="dot"></span>CFTV</div>
         </div>
       </div>
@@ -369,9 +368,7 @@
       <div class="monitor-group">
         <div class="monitor-group-label">Banco de Dados e Desenvolvimento</div>
         <div class="monitor-grid">
-          <div class="monitor-item"><span class="dot"></span>Oracle PL-SQL</div>
-          <div class="monitor-item"><span class="dot"></span>ERP (Omega ABC71)</div>
-          <div class="monitor-item"><span class="dot"></span>Pascal / Lazarus</div>
+          <div class="monitor-item"><span class="dot"></span>SQL</div>
           <div class="monitor-item"><span class="dot"></span>Git e GitHub</div>
         </div>
       </div>
@@ -399,26 +396,32 @@
       <div class="project-card">
         <div class="project-header">
           <span class="project-name">Ticket Manager — Sistema de Gestão de Chamados</span>
-          <span class="badge">FINALIZADO</span>
+          <span class="badge">VERSÃO 2</span>
         </div>
         <div class="project-body">
-          <p class="project-desc">Sistema de helpdesk desenvolvido do zero para uso interno, com integração a banco de dados Oracle. Concebido, projetado e implementado individualmente para substituir o controle manual de chamados técnicos.</p>
+          <p class="project-desc">Sistema web de chamados para uso interno, que atende todos os setores da empresa. Concebido, projetado e implementado individualmente. A primeira versão era um programa desktop em Pascal/Lazarus com Oracle; a versão 2 foi reescrita do zero em Python, abre direto no navegador e roda em um servidor Ubuntu da própria empresa.</p>
 
           <div class="stack-label">Stack</div>
           <div class="stack-tags">
-            <span class="tag">Pascal</span>
-            <span class="tag">Lazarus</span>
-            <span class="tag">Oracle</span>
-            <span class="tag">PL/SQL</span>
-            <span class="tag">ODBC</span>
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">SQLAlchemy</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">HTML / CSS / JavaScript</span>
+            <span class="tag">Ubuntu Server</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Gunicorn</span>
           </div>
 
           <div class="stack-label">Funcionalidades</div>
           <ul class="feature-list">
-            <li>Controle de permissões por nível de usuário</li>
-            <li>Notificações automáticas por e-mail</li>
-            <li>Sistema de comentários por chamado</li>
-            <li>Avaliação de atendimento pós-resolução</li>
+            <li>Chamados para qualquer setor, com anexos, conversa, encaminhamento e histórico completo</li>
+            <li>Prioridade por impacto × urgência e SLA de atendimento e solução, com base no ITIL</li>
+            <li>Avisos automáticos por e-mail, inclusive de SLA em risco ou estourado</li>
+            <li>Indicadores de SLA, demanda e satisfação, com relatórios em Excel e PDF</li>
+            <li>Inventário de TI e revisões preventivas, com abertura automática de chamado em caso de problema</li>
+            <li>Níveis de acesso (Usuário, Supervisor e Administrador) e área de documentos internos</li>
+            <li>Senhas com hash, proteção CSRF, backup diário e 100 testes automáticos</li>
           </ul>
         </div>
       </div>
@@ -438,13 +441,14 @@
             <span class="cert-name">Microsoft Certified: Azure Fundamentals (AZ-900)</span><br>
             <span class="cert-meta">Microsoft · Obtido em 27/08/2026 · ID: AC896FEF18592E70</span>
           </div>
-          <a class="btn" href="https://learn.microsoft.com/pt-br/users/henryduarte-6528/credentials/certification/azure-fundamentals" target="_blank" rel="noopener" style="font-size:11px; padding:6px 12px;">Verificar</a>
+          <a class="btn" href="certificados/az-900.pdf" target="_blank" rel="noopener" style="font-size:11px; padding:6px 12px;">Ver certificado</a>
         </div>
         <div class="cert-item">
           <div>
             <span class="cert-name">ITIL Foundation (Version 5)</span><br>
             <span class="cert-meta">PeopleCert · Obtido em 22/12/2026 · Nº: GR428045899HD</span>
           </div>
+          <a class="btn" href="certificados/itil-foundation-v5.pdf" target="_blank" rel="noopener" style="font-size:11px; padding:6px 12px;">Ver certificado</a>
         </div>
       </div>
     </div>
